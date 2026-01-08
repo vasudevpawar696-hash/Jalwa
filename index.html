@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jalwa Prediction Game 😈</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #e5e7eb; display:flex; justify-content:center; align-items:center; min-height:100vh; }
+    .card { background:#020617; padding:20px; border-radius:12px; width:100%; max-width:380px; box-shadow:0 0 20px rgba(0,0,0,.5); }
+    h1 { text-align:center; margin-bottom:10px; }
+    p { text-align:center; font-size:14px; color:#94a3b8; }
+    input, button, select { width:100%; padding:10px; margin-top:10px; border-radius:8px; border:none; }
+    button { background:#22c55e; color:#022c22; font-weight:bold; cursor:pointer; }
+    button:hover { opacity:.9; }
+    .result { margin-top:15px; text-align:center; font-size:18px; }
+    .admin { margin-top:20px; border-top:1px dashed #334155; padding-top:15px; }
+    .admin h3 { font-size:14px; color:#f87171; text-align:center; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🔥 Jalwa Prediction 🔮</h1>
+    <p>Enter your name and see your destiny</p>
+
+    <input id="name" placeholder="Your name" />
+    <button onclick="predict()">Check Prediction</button>
+
+    <div class="result" id="result"></div>
+
+    <div class="admin">
+      <h3>⚠️ Admin Prank Panel</h3>
+      <select id="mode">
+        <option value="random">Random Result</option>
+        <option value="win">Always Jalwa 😎</option>
+        <option va
